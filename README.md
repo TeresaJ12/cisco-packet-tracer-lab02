@@ -111,4 +111,4 @@ Two CYTACS classrooms use different IPv4 networks. Deploy a router between the L
 </ul>
 
 <h2>What was learned</h2>
-<p>The process of checking connections using ping and learning what ping packets and messages mean. The process and importance of checking connectivity and for the port status.</p>
+<p>The process of checking connections using ping and learning what ping packets and messages mean. The process and importance of checking connectivity and port status.</p>
